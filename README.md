@@ -26,6 +26,9 @@ The library supports GPIO Bit-banging and SPI interfaces via a port layer.
 
 **You must implement the functions defined in `ht1621_port.h`**. An example port for STM32 is provided.
 
+## Tools
+* [HT1621 Logic HLA](https://github.com/edholmes2232/HT1621_Logic_HLA) - Used to decode HT1621 data in Saleae Logic for debugging.
+
 ## License
 
 MIT
